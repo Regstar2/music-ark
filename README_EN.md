@@ -44,12 +44,12 @@ Download / Metadata / confirmed Sync or Upload actions
 ## Project status
 
 - stage: **Stable**;
-- current public release: **v1.0.0**;
+- current public release: **v1.0.1**;
 - release platform: **Windows x64**;
 - SQLite schema: **1.9.0**;
 - Authenticode: **UNSIGNED**.
 
-`v1.0.0` is published as the first stable public release. The installer and executable are not Authenticode-signed, so Windows SmartScreen may display a warning on first launch.
+`v1.0.1` updates the Windows app icon. The installer and executable are not Authenticode-signed, so Windows SmartScreen may display a warning on first launch.
 
 ## Screenshots
 
@@ -83,7 +83,7 @@ For libraries containing several thousand tracks, MusicArk uses cache-first load
 ## Quick start
 
 1. Open the [latest GitHub Release](../../releases/latest).
-2. Download `MusicArk-Setup-1.0.0-x64.exe` for a regular installation or `MusicArk-1.0.0-win-x64.zip` for portable use.
+2. Download `MusicArk-Setup-1.0.1-x64.exe` for a regular installation or `MusicArk-1.0.1-win-x64.zip` for portable use.
 3. Start MusicArk.
 4. If needed, sign in to Yandex Music with a user-provided token.
 5. Add local-library folders and run Scan.
@@ -103,7 +103,7 @@ External service availability should not be required for local browsing and work
 
 ### Installer
 
-`MusicArk-Setup-1.0.0-x64.exe` installs the application for the current user under:
+`MusicArk-Setup-1.0.1-x64.exe` installs the application for the current user under:
 
 ```text
 %LOCALAPPDATA%\Programs\Music Ark
@@ -111,7 +111,7 @@ External service availability should not be required for local browsing and work
 
 ### Portable
 
-`MusicArk-1.0.0-win-x64.zip` can be extracted to any user-writable directory and started through `Music Ark.exe`.
+`MusicArk-1.0.1-win-x64.zip` can be extracted to any user-writable directory and started through `Music Ark.exe`.
 
 Mutable user data is stored separately under:
 
@@ -192,14 +192,14 @@ flutter run -d windows
 Final Windows packaging runs from source state where `VERSION` already matches the release version:
 
 ```powershell
-.\scripts\release.ps1 -Version v1.0.0
+.\scripts\release.ps1 -Version v1.0.1
 ```
 
-For `v1.0.0`, the pipeline produces:
+For `v1.0.1`, the pipeline produces:
 
 ```text
-MusicArk-1.0.0-win-x64.zip
-MusicArk-Setup-1.0.0-x64.exe
+MusicArk-1.0.1-win-x64.zip
+MusicArk-Setup-1.0.1-x64.exe
 SHA256SUMS.txt
 update-manifest.json
 ```
@@ -217,7 +217,7 @@ The repository also contains `Trusted CI` for trusted owner PR/workflow-dispatch
 ## Documentation
 
 - [CHANGELOG.md](CHANGELOG.md) — project history;
-- [v1.0.0 release notes](docs/releases/v1.0.0_EN.md) — details of the first public release;
+- [v1.0.1 release notes](docs/releases/v1.0.1_EN.md) — changes in this release;
 - [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) — redistributed components, licenses, and source obligations.
 
 ## Feedback
@@ -234,7 +234,7 @@ Do not publish tokens, cookies, proxy passwords, signed URLs, or other credentia
 - automatic `ORIGINAL / CENSORED` analysis is not treated as absolute truth and uncertain cases require review;
 - MusicArk is not a bidirectional filesystem mirror and must not automatically delete, rename, or overwrite existing local tracks;
 - update/install actions do not proceed without an explicit user step;
-- v1.0.0 is distributed without an Authenticode signature.
+- v1.0.1 is distributed without an Authenticode signature.
 
 ## License
 

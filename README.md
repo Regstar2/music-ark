@@ -44,12 +44,12 @@ Download / Metadata / подтверждённые Sync или Upload дейст
 ## Статус проекта
 
 - стадия: **Stable**;
-- текущий публичный релиз: **v1.0.0**;
+- текущий публичный релиз: **v1.0.1**;
 - платформа релиза: **Windows x64**;
 - SQLite schema: **1.9.0**;
 - Authenticode: **UNSIGNED**.
 
-`v1.0.0` опубликован как первый стабильный публичный релиз. Установщик и executable не подписаны Authenticode, поэтому Windows SmartScreen может показать предупреждение при первом запуске.
+`v1.0.1` обновляет значок приложения в Windows. Установщик и executable не подписаны Authenticode, поэтому Windows SmartScreen может показать предупреждение при первом запуске.
 
 ## Скриншоты
 
@@ -83,7 +83,7 @@ Download / Metadata / подтверждённые Sync или Upload дейст
 ## Быстрый старт
 
 1. Откройте [последний GitHub Release](../../releases/latest).
-2. Скачайте `MusicArk-Setup-1.0.0-x64.exe` для обычной установки или `MusicArk-1.0.0-win-x64.zip` для portable-запуска.
+2. Скачайте `MusicArk-Setup-1.0.1-x64.exe` для обычной установки или `MusicArk-1.0.1-win-x64.zip` для portable-запуска.
 3. Запустите MusicArk.
 4. При необходимости войдите в Яндекс Музыку с пользовательским токеном.
 5. Добавьте папки локальной библиотеки и запустите Scan.
@@ -103,7 +103,7 @@ Download / Metadata / подтверждённые Sync или Upload дейст
 
 ### Installer
 
-`MusicArk-Setup-1.0.0-x64.exe` устанавливает приложение для текущего пользователя в:
+`MusicArk-Setup-1.0.1-x64.exe` устанавливает приложение для текущего пользователя в:
 
 ```text
 %LOCALAPPDATA%\Programs\Music Ark
@@ -111,7 +111,7 @@ Download / Metadata / подтверждённые Sync или Upload дейст
 
 ### Portable
 
-`MusicArk-1.0.0-win-x64.zip` можно распаковать в любой доступный пользователю каталог и запустить `Music Ark.exe`.
+`MusicArk-1.0.1-win-x64.zip` можно распаковать в любой доступный пользователю каталог и запустить `Music Ark.exe`.
 
 Пользовательские данные хранятся отдельно:
 
@@ -192,14 +192,14 @@ flutter run -d windows
 Финальная Windows-упаковка выполняется из source state, где `VERSION` уже соответствует версии релиза:
 
 ```powershell
-.\scripts\release.ps1 -Version v1.0.0
+.\scripts\release.ps1 -Version v1.0.1
 ```
 
-Для `v1.0.0` pipeline формирует:
+Для `v1.0.1` pipeline формирует:
 
 ```text
-MusicArk-1.0.0-win-x64.zip
-MusicArk-Setup-1.0.0-x64.exe
+MusicArk-1.0.1-win-x64.zip
+MusicArk-Setup-1.0.1-x64.exe
 SHA256SUMS.txt
 update-manifest.json
 ```
@@ -217,7 +217,7 @@ update-manifest.json
 ## Документация
 
 - [CHANGELOG.md](CHANGELOG.md) — история изменений;
-- [Release notes v1.0.0](docs/releases/v1.0.0.md) — подробности первого публичного релиза;
+- [Release notes v1.0.1](docs/releases/v1.0.1.md) — изменения в этой версии;
 - [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) — сторонние компоненты, лицензии и source obligations.
 
 ## Обратная связь
@@ -234,7 +234,7 @@ update-manifest.json
 - автоматическое определение `ORIGINAL / CENSORED` не считается абсолютной истиной и сомнительные случаи требуют проверки;
 - MusicArk не является двунаправленным filesystem mirror и не должен автоматически удалять, переименовывать или перезаписывать существующие локальные треки;
 - update/install действия не выполняются без явного пользовательского шага;
-- v1.0.0 распространяется без Authenticode-подписи.
+- v1.0.1 распространяется без Authenticode-подписи.
 
 ## Лицензия
 
